@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "account": "opsix-net",
+  "focus": "Practical software engineering, scientific research tools, and automation across sectors",
+  "title": "Small Arrays, Big Questions: Practical Statistics for Time-Series Data",
+  "article": "articles/2026-11-30-practical-statistics-time-series-arrays.md",
+  "utility_kind": "log-summary",
+  "utility_title": "Log Summary: Severity Counts Without Message Copies",
+  "utility_use_case": "A reliability engineer or scientific software team can run `log-summary.sh` over a permitted application log to get a compact count of severity labels and selected patterns, without copying message text into a ticket or notebook. This is a useful first-pass descriptive check, not redaction, root-cause analysis, or a statistical inference.",
+  "domain": "observability and reliability engineering",
+  "tags": [
+    "statistics",
+    "time-series",
+    "numpy",
+    "finance",
+    "observability",
+    "reliability",
+    "python",
+    "bash"
+  ],
+  "source": {
+    "book_label": "Python Libraries for Finance_ Power Precision -- Publishing, Reactive & Van Der Post, Hayden -- 2024 -- Reactive Publishing",
+    "section_title": "0.00806452 0.008 0.00793651 0.00787402 0.0078125 ]",
+    "book_sha256": "683170d38f993f3e740d1e08fd6b2c9728c83f27595a35e174eda996aaab31aa",
+    "excerpt_sha256": "d71cf3a1ce8f79084c8810605cda9ac1439f35c15c009908ac73a515a6c68a4c",
+    "excerpt_truncated": false
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0919be6585d48d72016b0dab952dd087d099baffde14baf5da",
+    "usage": {
+      "input_tokens": 3183,
+      "input_tokens_details": {
+        "cache_write_tokens": 3180,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 3180
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 3963,
+      "output_tokens_details": {
+        "reasoning_tokens": 314
+      },
+      "total_tokens": 7146
+    },
+    "generated_at": "2026-11-30T17:00:38.914300+00:00",
+    "estimated_standard_usd": 0.0022998000000000003,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0fde7fea1cbdbb3d016b0dabb808f887d0baf58bd98baf2fcd",
+      "usage": {
+        "input_tokens": 6629,
+        "input_tokens_details": {
+          "cache_write_tokens": 6626,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6626
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2260,
+        "output_tokens_details": {
+          "reasoning_tokens": 2142
+        },
+        "total_tokens": 8889
+      },
+      "reviewed_at": "2026-11-30T17:01:15.288610+00:00",
+      "summary": "Corrected the README’s unconditional linear-runtime claim because regular-expression searches can take more than linear time. The article’s worked calculations and the other reviewed documentation claims are technically sound.",
+      "edits": [
+        {
+          "field": "utility_readme",
+          "old": "Runtime is linear in input size, with regular-expression search cost dependent on the pattern and line contents.",
+          "new": "The script reads each input line once, while regular-expression search cost depends on the pattern and line contents."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0017929
+    }
+  },
+  "validation": {
+    "article_words": 1326,
+    "glossary_terms": 11,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
