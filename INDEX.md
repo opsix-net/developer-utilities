@@ -37,3 +37,4 @@
 | 2026-11-26 | [dependency-order](tools/2026-11-26/dependency-order/README.md) | build systems and workflow orchestration | <!-- publication:2026-11-26 -->
 | 2026-11-27 | [Duplicate Report for Asset Pipelines](tools/2026-11-27/duplicate-report/README.md) | asset pipelines and storage engineering | <!-- publication:2026-11-27 -->
 | 2026-11-30 | [Log Summary: Severity Counts Without Message Copies](tools/2026-11-30/log-summary/README.md) | observability and reliability engineering | <!-- publication:2026-11-30 -->
+| 2026-12-01 | [csv-profile: A CSV Data Quality Snapshot](tools/2026-12-01/csv-profile/README.md) | analytics and data quality | <!-- publication:2026-12-01 -->

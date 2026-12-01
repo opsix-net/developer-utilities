@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "account": "opsix-net",
+  "focus": "Practical software engineering, scientific research tools, and automation across sectors",
+  "title": "From KPI Numbers to Trustworthy Decisions",
+  "article": "articles/2026-12-01-from-kpi-numbers-to-trustworthy-decisions.md",
+  "utility_kind": "csv-profile",
+  "utility_title": "csv-profile: A CSV Data Quality Snapshot",
+  "utility_use_case": "Before calculating a research summary or operational KPI, run csv-profile on the incoming CSV to spot blank fields, malformed row widths, and unexpected numeric ranges. Treat the output as a screening report, then apply domain-specific validation and documented missing-data rules.",
+  "domain": "analytics and data quality",
+  "tags": [
+    "analytics",
+    "data-quality",
+    "finance",
+    "csv",
+    "python",
+    "research"
+  ],
+  "source": {
+    "book_label": "Python & R- The dynamic duo for Finance- A comprehensive",
+    "section_title": "Chapter 15: Performance Metrics and KPIs",
+    "book_sha256": "61ec449554752df0f23480ddd6295cbb522ef6b0a0979df9e9d86a95b35a6e90",
+    "excerpt_sha256": "7ebb82ebd43f45463702d4cc814aa3519f423be0061d81528d0904529a49abe2",
+    "excerpt_truncated": false
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0bb89b52bc97c42b016b0efd15216487d087973444a8a37d6b",
+    "usage": {
+      "input_tokens": 4287,
+      "input_tokens_details": {
+        "cache_write_tokens": 4284,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 4284
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 3743,
+      "output_tokens_details": {
+        "reasoning_tokens": 209
+      },
+      "total_tokens": 8030
+    },
+    "generated_at": "2026-12-01T17:00:35.507932+00:00",
+    "estimated_standard_usd": 0.0023001999999999996,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0d3934eb24f2572c016b0efd3468fc87d0b7a8c8906b99d713",
+      "usage": {
+        "input_tokens": 7652,
+        "input_tokens_details": {
+          "cache_write_tokens": 7649,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7649
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1685,
+        "output_tokens_details": {
+          "reasoning_tokens": 1498
+        },
+        "total_tokens": 9337
+      },
+      "reviewed_at": "2026-12-01T17:01:01.164132+00:00",
+      "summary": "Corrected the README’s description of the CLI options and documented that summing large finite values can overflow and prevent JSON output. The worked arithmetic checks out.",
+      "edits": [
+        {
+          "field": "utility_readme",
+          "old": "The only supported option is the required `--file` argument.",
+          "new": "The required `--file` argument is the only data option; argparse also provides its standard `--help` option."
+        },
+        {
+          "field": "utility_readme",
+          "old": "Numeric statistics describe only finite values successfully parsed as numbers.",
+          "new": "Only finite parsed values are included, but summing very large finite values can overflow and prevent JSON output."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0016077
+    }
+  },
+  "validation": {
+    "article_words": 1648,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
