@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "account": "opsix-net",
+  "focus": "Practical software engineering, scientific research tools, and automation across sectors",
+  "title": "Automation That Respects the Order of Work",
+  "article": "articles/2026-12-02-automation-respects-order-of-work.md",
+  "utility_kind": "dependency-order",
+  "utility_title": "dependency-order",
+  "utility_use_case": "A laboratory team can describe a daily data workflow as dependencies: retrieve instrument files, validate metadata, calibrate readings, calculate summaries, then publish a report. Before scheduling the workflow, the team runs `dependency-order` to confirm that the declared prerequisites admit an order and to catch cycles that would otherwise leave work waiting indefinitely. The result helps review workflow structure, but does not execute the steps or establish that the scientific dependencies are complete.",
+  "domain": "build systems and workflow orchestration",
+  "tags": [
+    "automation",
+    "build-systems",
+    "workflow",
+    "python",
+    "research-tools"
+  ],
+  "source": {
+    "book_label": "Python for Accounting- The comprehensive guide",
+    "section_title": "Chapter 4: Automation and Efficiency",
+    "book_sha256": "5d34909030dace17320203cca082730b6cb23e9ac91911a6d19f2b40fd73886e",
+    "excerpt_sha256": "9f55399e8c052ee970dc11f047753f4198034873a7ced0274011987d0369564a",
+    "excerpt_truncated": false
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0a573d17ed599c51016b104e959e6887d09e6a752a10744fbf",
+    "usage": {
+      "input_tokens": 4617,
+      "input_tokens_details": {
+        "cache_write_tokens": 4614,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 4614
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 3899,
+      "output_tokens_details": {
+        "reasoning_tokens": 143
+      },
+      "total_tokens": 8516
+    },
+    "generated_at": "2026-12-02T17:00:34.140969+00:00",
+    "estimated_standard_usd": 0.0024111999999999996,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_07ad3584be997125016b104eb30c5487d0bc3c3f62ca7bbd08",
+      "usage": {
+        "input_tokens": 8192,
+        "input_tokens_details": {
+          "cache_write_tokens": 8189,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8189
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1070,
+        "output_tokens_details": {
+          "reasoning_tokens": 954
+        },
+        "total_tokens": 9262
+      },
+      "reviewed_at": "2026-12-02T17:00:45.527981+00:00",
+      "summary": "Corrected the worked example’s statement about which tasks are eligible after `check`.",
+      "edits": [
+        {
+          "field": "article_markdown",
+          "old": "After `check` finishes, both `calibrate` and `summarize` are eligible if the only stated prerequisites are considered.",
+          "new": "If the `calibrate` prerequisite were omitted, both `calibrate` and `summarize` would be eligible after `check` finishes."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0013542
+    }
+  },
+  "validation": {
+    "article_words": 1586,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
