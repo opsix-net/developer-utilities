@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "account": "opsix-net",
+  "focus": "Practical software engineering, scientific research tools, and automation across sectors",
+  "title": "When an Audit Queue Has Blind Spots",
+  "article": "articles/2026-12-28-when-an-audit-queue-has-blind-spots.md",
+  "utility_kind": "duplicate-report",
+  "utility_title": "Duplicate Report for Asset Trees",
+  "utility_use_case": "A research or build team can scan an asset directory before a storage review, identify groups of byte-identical files, and use the relative paths and potential byte totals to prioritize human inspection. The tool only reports findings. It never deletes anything.",
+  "domain": "asset pipelines and storage engineering",
+  "tags": [
+    "llm-oversight",
+    "audit-allocation",
+    "dataset-evaluation",
+    "asset-pipelines",
+    "storage-engineering",
+    "research-tools"
+  ],
+  "source": {
+    "provider": "arxiv",
+    "id": "arXiv:2612.41276",
+    "url": "https://arxiv.org/abs/2612.41276",
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "authors": [
+      "Aymen Fakhreddine"
+    ],
+    "published": "2026-12-24T17:13:00Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "license": null,
+    "comment": "Accepted at the MultiRobust workshop at AAAI 2027",
+    "excerpt_sha256": "5c4bd5cdfcc5498c2089177ddb342d16d1b1a3ac12e43b61c7930578dd54fea4",
+    "excerpt_truncated": false,
+    "query": "cat:cs.SE OR cat:cs.DS OR cat:cs.LG OR cat:cs.AI OR cat:cs.DB OR cat:cs.PL OR cat:cs.MS",
+    "selection_seed": "2026-12-28|opsix-net|arxiv|source|v2",
+    "retrieved_at": "2026-12-26T21:32:06.803153+00:00"
+  },
+  "product_brief": {
+    "product_capability": "A transparent, read-only asset audit that identifies byte-identical files in a directory tree and estimates potential redundant storage, giving engineers a concrete inventory for a separately reviewed cleanup decision.",
+    "dataset_requirements": "Provide a local directory tree of files accessible to the process. The utility reads file bytes and emits JSON; it needs no external dataset, labels, or network access. Symlinks and paths containing hidden components are skipped. The paper's evaluation data are not required and the abstract does not provide a public dataset location or licence.",
+    "application_fit": "Build engineers, researchers, and data stewards can run the report during storage reviews or before archiving experiment assets. They inspect duplicate groups and their relative paths, then decide through their normal review process whether any files are genuinely redundant. It is a descriptive inventory, not automated cleanup.",
+    "mvp_scope": "Use the existing command with one asset directory, retain the JSON output, and manually inspect the reported groups. No application layer, deletion workflow, scheduling system, or integration is needed to obtain a useful first inventory.",
+    "feasibility_risks": "The scan reads all bytes of eligible same-size candidate groups, so large trees or many similarly sized files can take substantial I/O. Files may change during scanning, and byte-identical results do not establish that copies are safe to remove. Hidden paths and symlinks are excluded. The paper's data availability and licence are unspecified in the abstract and are unrelated to this utility's local input."
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_014dcaf6fb0191ff016b3032806b3087d19fdd2b31dbc42585",
+    "usage": {
+      "input_tokens": 1931,
+      "input_tokens_details": {
+        "cache_write_tokens": 1928,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1928
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4506,
+      "output_tokens_details": {
+        "reasoning_tokens": 223
+      },
+      "total_tokens": 6437
+    },
+    "generated_at": "2026-12-26T21:33:18.767266+00:00",
+    "estimated_standard_usd": 0.0024461,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0b998755233d8bac016b30329f294087d2ab4d184e145a4359",
+      "usage": {
+        "input_tokens": 5737,
+        "input_tokens_details": {
+          "cache_write_tokens": 5734,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5734
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2936,
+        "output_tokens_details": {
+          "reasoning_tokens": 2738
+        },
+        "total_tokens": 8673
+      },
+      "reviewed_at": "2026-12-26T21:33:50.271904+00:00",
+      "summary": "The worked examples and checksums are correct. Removed an author attribution not supported by the supplied metadata, and corrected README claims about which files are read and how traversal errors are handled.",
+      "edits": [
+        {
+          "field": "article_markdown",
+          "old": "Aymen Fakhreddine’s paper,",
+          "new": "The paper,"
+        },
+        {
+          "field": "article_markdown",
+          "old": "Aymen Fakhreddine, ",
+          "new": ""
+        },
+        {
+          "field": "utility_readme",
+          "old": "Files are read as bytes.",
+          "new": "Files in same-size groups of two or more are read as bytes."
+        },
+        {
+          "field": "utility_readme",
+          "old": "Permissions, I/O errors, or a nonexistent root produce an argparse error.",
+          "new": "I/O errors raised while checking or hashing files, or a nonexistent root, produce an argparse error; traversal errors may be suppressed by pathlib."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0020417
+    }
+  },
+  "validation": {
+    "article_words": 1924,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
