@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "account": "opsix-net",
+  "focus": "Practical software engineering, scientific research tools, and automation across sectors",
+  "title": "Two Foci, One Mathematics: Building Tools for Proof and Understanding",
+  "article": "articles/2026-12-30-two-foci-mathematics-proof-understanding.md",
+  "utility_kind": "matrix-audit",
+  "utility_title": "matrix-audit",
+  "utility_use_case": "A researcher or engineer can run an exact, reproducible rank and determinant check on a small matrix before using it in a calculation. The result helps expose rank deficiency and records pivot columns, while leaving domain interpretation, input validation, and scientific judgment to the user.",
+  "domain": "scientific computing and engineering",
+  "tags": [
+    "mathematics",
+    "ai",
+    "proof-assistants",
+    "research-software",
+    "scientific-computing",
+    "linear-algebra"
+  ],
+  "source": {
+    "provider": "arxiv",
+    "id": "arXiv:2612.47111",
+    "url": "https://arxiv.org/abs/2612.47111",
+    "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+    "authors": [
+      "Raffaele Marco Carbone",
+      "Marco D'Ambra"
+    ],
+    "published": "2026-12-29T18:23:06Z",
+    "primary_category": "math.HO",
+    "categories": [
+      "math.HO",
+      "cs.AI",
+      "cs.CY"
+    ],
+    "license": null,
+    "comment": "13 pages, 1 figure",
+    "excerpt_sha256": "1349a78b87e3637d94f75806008afd748b95203f3e5d1192d7a843ad85bdc41b",
+    "excerpt_truncated": false,
+    "query": "cat:cs.SE OR cat:cs.DS OR cat:cs.LG OR cat:cs.AI OR cat:cs.DB OR cat:cs.PL OR cat:cs.MS",
+    "selection_seed": "2026-12-30|opsix-net|arxiv|source|v2",
+    "retrieved_at": "2026-12-30T17:00:02.738228+00:00"
+  },
+  "product_brief": {
+    "product_capability": "A lightweight matrix-audit step for research and engineering workflows that reports exact rational rank and pivot columns, plus determinant and singularity for square matrices. It is a focused calculation, not an automated scientific validator or an implementation proposed by the paper.",
+    "dataset_requirements": "Input is a JSON array containing 1 to 100 rectangular rows and 1 to 100 columns. Entries may be numeric values or rational strings such as \"3/7\"; booleans and malformed entries are rejected, and missing values are not imputed. The paper specifies no dataset. The SuiteSparse Matrix Collection is a candidate source for selected test matrices, but availability and licence vary by contribution. Obtain matrices from their published sources, inspect each source's terms, and handle conversion to JSON explicitly.",
+    "application_fit": "Computational scientists, engineers, and educators can use the tool to audit a small matrix, reproduce an exact calculation, or teach rank and determinant. A practical workflow records the matrix source and licence, converts an appropriate example to JSON, runs the command, and reviews the output in its domain context. A dataset-backed test collection can add provenance and independently checked expected results.",
+    "mvp_scope": "Support the existing single-matrix JSON input and exact outputs only. Test square and rectangular matrices, singular and full-rank cases, row swaps, and rational-string entries. Keep source provenance outside the calculation, and do not add bulk formats, imputation, a user interface, or automated interpretation.",
+    "feasibility_risks": "The 100-by-100 bounds do not guarantee fast execution for entries with large rational numerators or denominators. The input must already be rectangular and meaningful; there is no cleaning or missing-data policy beyond rejection. Public collection access and licences vary, and conversion may introduce errors. Exact rank and determinant do not assess conditioning or scientific validity, so testing needs independently verified examples and careful interpretation."
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_06fee4556909e6e5016b3538c1f8f887d0a65c02be70d364ae",
+    "usage": {
+      "input_tokens": 2032,
+      "input_tokens_details": {
+        "cache_write_tokens": 2029,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2029
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4507,
+      "output_tokens_details": {
+        "reasoning_tokens": 270
+      },
+      "total_tokens": 6539
+    },
+    "generated_at": "2026-12-30T17:01:24.192352+00:00",
+    "estimated_standard_usd": 0.0024567,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_061f7cca41ccc659016b3538e4b73887d09478be020136c89f",
+      "usage": {
+        "input_tokens": 5774,
+        "input_tokens_details": {
+          "cache_write_tokens": 5771,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5771
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2529,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 8303
+      },
+      "reviewed_at": "2026-12-30T17:01:41.341236+00:00",
+      "summary": "Corrected an overbroad proof-checking claim, documented the executable's 80-character entry limit, and removed author names not supported by the supplied paper metadata.",
+      "edits": [
+        {
+          "field": "article_markdown",
+          "old": "A proof assistant can check a long formal argument in seconds.",
+          "new": "A proof assistant can check a formal argument against its rules."
+        },
+        {
+          "field": "article_markdown",
+          "old": "The tool needs one rectangular matrix encoded as JSON: an array of 1 to 100 row arrays, each with 1 to 100 entries. Entries must be bounded numeric or rational values; rational values may be strings, for example `\"3/7\"`.",
+          "new": "The tool needs one rectangular matrix encoded as JSON: an array of 1 to 100 row arrays, each with 1 to 100 entries. Each entry's string representation must be at most 80 characters. Entries must be numeric values or rational values expressed as strings, for example `\"3/7\"`."
+        },
+        {
+          "field": "article_markdown",
+          "old": "Carbone, Raffaele Marco, and Marco D'Ambra. “Widening Mathematics: On the Two Foci of Mathematics in the Age of AI.” arXiv:2612.47111, 2026. https://arxiv.org/abs/2612.47111",
+          "new": "“Widening Mathematics: On the Two Foci of Mathematics in the Age of AI.” arXiv:2612.47111, 2026. https://arxiv.org/abs/2612.47111"
+        },
+        {
+          "field": "utility_readme",
+          "old": "Entries are converted to Python `Fraction` values from their string representations.",
+          "new": "Entries are converted to Python `Fraction` values from their string representations, each of which must be at most 80 characters long."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0018419
+    }
+  },
+  "validation": {
+    "article_words": 1729,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
