@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "account": "opsix-net",
+  "focus": "Practical software engineering, scientific research tools, and automation across sectors",
+  "title": "Reading 3D Objects from the Weights of a Scene",
+  "article": "articles/2026-12-31-reading-3d-objects-from-scene-weights.md",
+  "utility_kind": "dependency-order",
+  "utility_title": "Dependency Order",
+  "utility_use_case": "Before scheduling a data-heavy research pipeline, a developer can encode prerequisites such as preparation before fitting, and fitting before inference. Running the CLI reveals whether those declared steps have a deterministic order or contain a cycle. It is a graph validator only, not a scheduler, data validator, or object-localization implementation.",
+  "domain": "build systems and workflow orchestration",
+  "tags": [
+    "computer-vision",
+    "nerf",
+    "3d-localization",
+    "machine-learning",
+    "workflow-tools"
+  ],
+  "source": {
+    "provider": "arxiv",
+    "id": "arXiv:2612.49149",
+    "url": "https://arxiv.org/abs/2612.49149",
+    "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "authors": [
+      "Azeez Abdikarim",
+      "Simon Matern",
+      "Olaf Hellwich"
+    ],
+    "published": "2026-12-30T18:58:13Z",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "license": null,
+    "comment": "",
+    "excerpt_sha256": "15d867c8b5e0cf04bc54d601ec480db4b52192a450861c6fbd15781b4711620d",
+    "excerpt_truncated": false,
+    "query": "cat:cs.SE OR cat:cs.DS OR cat:cs.LG OR cat:cs.AI OR cat:cs.DB OR cat:cs.PL OR cat:cs.MS",
+    "selection_seed": "2026-12-31|opsix-net|arxiv|source|v2",
+    "retrieved_at": "2026-12-31T17:00:02.942604+00:00"
+  },
+  "product_brief": {
+    "product_capability": "Build a supervised reader that consumes the three feature planes of a fitted Tri-MipRF model and predicts a class-conditioned 3D bounding box. The applied capability is direct localization from stored scene weights instead of rendering multiple views before detection. A separate dependency-order check can validate an orchestration graph for preparing scenes, fitting models, inference, and evaluation, but it does not perform localization.",
+    "dataset_requirements": "The reader needs fitted Tri-MipRF models with three feature planes, scene or model identifiers, object classes, and reference 3D boxes in consistent coordinates. The abstract reports 12,491 fitted models based on real-world Objectron scenes but does not specify a public download location or redistribution terms for the fitted weights. Objectron is a public candidate to investigate through official project resources; verify current access, coverage, annotation format, and licensing before use. Budget for model-array storage and a reproducible scene-to-box mapping.",
+    "application_fit": "Researchers and perception engineers can use this after fitting a Tri-MipRF scene when they need a quick object box for indexing, inspection, or downstream analysis. The workflow value to test is whether direct plane reading satisfies latency and accuracy requirements that rendering multiple views does not. The applied dataset must pair each fitted representation with supervised 3D boxes so training and evaluation can measure localization rather than image-level detection alone.",
+    "mvp_scope": "Start with one supported object class and a fixed train, validation, and test split of fitted Tri-MipRF scenes with verified box coordinates. Train a plane reader, report mean 3D IoU and rates above 0.25 and 0.50, and record per-scene inference latency on named hardware. Compare a rendering-based baseline only if its detector and dependencies are available. Avoid building a general NeRF platform or claiming support for every scene type.",
+    "feasibility_risks": "The abstract's results concern fitted Tri-MipRF models and supervised labels, not transfer to other representations or domains. Fitted weights, annotations, and detector code can have distinct access and licensing conditions. Training separate ResNet-50 encoders and storing thousands of models may require substantial compute and disk. Coordinate inconsistencies, leakage between related scenes, category imbalance, and mismatched timing setups can undermine evaluation. The abstract alone does not resolve these issues."
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0c704ce3c972ff42016b368a389c0c87d091c3cab894638166",
+    "usage": {
+      "input_tokens": 2042,
+      "input_tokens_details": {
+        "cache_write_tokens": 2039,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2039
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5150,
+      "output_tokens_details": {
+        "reasoning_tokens": 157
+      },
+      "total_tokens": 7192
+    },
+    "generated_at": "2026-12-31T17:01:11.583558+00:00",
+    "estimated_standard_usd": 0.0027792,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_03b5f109abe1ecdb016b368a58052487d08e1e278d8778d5b4",
+      "usage": {
+        "input_tokens": 6545,
+        "input_tokens_details": {
+          "cache_write_tokens": 6542,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6542
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2196,
+        "output_tokens_details": {
+          "reasoning_tokens": 1981
+        },
+        "total_tokens": 8741
+      },
+      "reviewed_at": "2026-12-31T17:01:26.050330+00:00",
+      "summary": "The worked graph counts, dependency direction, runtime ratio, reported paper metrics, and utility behavior agree with the supplied source and abstract. Removed author names not present in the supplied paper metadata and avoided asserting Objectron's public status based on the abstract alone.",
+      "edits": [
+        {
+          "field": "article_markdown",
+          "old": "Azeez Abdikarim, Simon Matern, and Olaf Hellwich, “Weight-Space 3D Object Localization on Real-World NeRFs,” arXiv:2612.49149, https://arxiv.org/abs/2612.49149.",
+          "new": "“Weight-Space 3D Object Localization on Real-World NeRFs,” arXiv:2612.49149, https://arxiv.org/abs/2612.49149."
+        },
+        {
+          "field": "article_markdown",
+          "old": "Objectron is a public dataset candidate",
+          "new": "Objectron is a dataset candidate"
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0017525
+    }
+  },
+  "validation": {
+    "article_words": 2025,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
